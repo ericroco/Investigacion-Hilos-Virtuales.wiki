@@ -1,5 +1,3 @@
-# Java Virtual Threads
-
 ## 1. Introducción
 
 Java ha evolucionado constantemente en su forma de manejar la concurrencia. Desde hilos nativos hasta frameworks como `java.util.concurrent`, siempre se ha buscado mejorar el rendimiento y la simplicidad en aplicaciones concurrentes. Con la llegada de **Virtual Threads** en Java 21, se introduce una nueva forma de trabajar con hilos altamente escalables, reduciendo los costos asociados al uso de recursos del sistema operativo.
