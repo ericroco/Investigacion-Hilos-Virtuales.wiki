@@ -128,8 +128,6 @@ Los **virtual threads** representan un cambio fundamental en cómo se concibe la
 
 Creo firmemente que esta tecnología será adoptada ampliamente en los próximos años, especialmente en entornos de servidores web, microservicios y aplicaciones cloud-native donde la escalabilidad es crítica.
 
-Además, combinada con **Structured Concurrency** y **Sequences (Flows)**, Java está tomando un rumbo moderno que competirá directamente con lenguajes como Go y Kotlin en términos de simplicidad y rendimiento concurrente.
-
 ---
 
 ## 10. Conclusiones
